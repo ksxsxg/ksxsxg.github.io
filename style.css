@@ -1,0 +1,104 @@
+/* 全局样式 背景、字体 */
+body {
+    background-color: #e6f7e6;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #224422;
+    line-height: 1.6;
+}
+
+/* 所有标题样式 h1~h3 */
+h1 {
+    color: #1b661b;
+    font-size: 32px;
+    text-align: center;
+    margin-top: 30px;
+}
+h2 {
+    color: #287d28;
+    font-size: 26px;
+    margin: 20px 15px;
+}
+h3 {
+    color: #349634;
+    font-size: 22px;
+    margin: 15px;
+}
+
+/* 段落样式 */
+p {
+    font-size: 17px;
+    margin: 12px 20px;
+    padding: 5px;
+}
+
+/* 导航栏样式 */
+nav {
+    background-color: #226622;
+    padding: 16px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 14px;
+}
+nav a:hover {
+    color: #b9f2b9;
+    text-decoration: underline;
+}
+
+/* 按钮样式（课程要求带CSS样式的按钮） */
+.button {
+    display: inline-block;
+    background-color: #2e992e;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin: 15px 20px;
+}
+.button:hover {
+    background-color: #1f751f;
+}
+
+/* 列表 */
+ul, ol {
+    margin: 10px 40px;
+    font-size: 17px;
+}
+
+/* 表格 */
+table {
+    border-collapse: collapse;
+    width: 85%;
+    margin: 20px auto;
+    background-color: #f0fff0;
+}
+th, td {
+    border: 1px solid #227722;
+    padding: 12px;
+    text-align: center;
+}
+th {
+    background-color: #349634;
+    color: white;
+}
+
+/* 页脚导航 */
+footer {
+    background-color: #1b551b;
+    padding: 15px;
+    text-align: center;
+    margin-top: 40px;
+}
+footer a {
+    color: #c7ffc7;
+    margin: 0 10px;
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
